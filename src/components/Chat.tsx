@@ -48,8 +48,14 @@ export default function Chat({ id, locale, strings: s, scenarios }: Props) {
     if (data) setV(data);
   }
   async function toggle(idx: number, flag: string) {
-    const r = await post(`/api/practice/${id}/mark`, { idx, flag });
-    if (r && v) setV({ ...v, messages: v.messages.map((m) => (m.idx === idx ? { ...m, marks: r.marks } : m)) });
+    if (!v) return;
+    // Optimistic: flip the chip immediately, restore it if the server refuses.
+    const before = v;
+    setV({ ...v, messages: v.messages.map((m) => (m.idx === idx ? { ...m, marks: m.marks.includes(flag) ? m.marks.filter((x) => x !== flag) : [...m.marks, flag] } : m)) });
+    try {
+      const r = await fetch(`/api/practice/${id}/mark`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ idx, flag }) });
+      if (!r.ok) { setV(before); setErr(s.error); }
+    } catch { setV(before); setErr(s.error); }
   }
 
   if (!v) return <p className="note">{err || "…"}</p>;
@@ -80,7 +86,7 @@ export default function Chat({ id, locale, strings: s, scenarios }: Props) {
                         {open === m.idx && (
                           <div className="flag-pick" role="group" aria-label={s.flagThis}>
                             {FLAG_IDS.map((f) => (
-                              <button key={f} className={`ghost ${m.marks.includes(f) ? "on" : ""}`} aria-pressed={m.marks.includes(f)} onClick={() => toggle(m.idx, f)} disabled={busy}>{fl(f)}</button>
+                              <button key={f} className={`ghost ${m.marks.includes(f) ? "on" : ""}`} aria-pressed={m.marks.includes(f)} onClick={() => toggle(m.idx, f)}>{fl(f)}</button>
                             ))}
                           </div>
                         )}
