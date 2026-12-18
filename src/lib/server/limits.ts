@@ -35,7 +35,8 @@ const AI_DAILY_CAP = () => Number(process.env.AI_DAILY_CAP ?? 1500);
 
 /** Global daily AI budget. False means: use the scripted/rules fallback. */
 export async function aiBudgetAvailable(): Promise<boolean> {
-  if (!process.env.AI_GATEWAY_API_KEY && !process.env.VERCEL_OIDC_TOKEN && process.env.AI_FORCE !== "1") return false;
+  // On Vercel the AI Gateway authenticates with the deployment's OIDC identity, so no key is needed there.
+  if (!process.env.AI_GATEWAY_API_KEY && !process.env.VERCEL_OIDC_TOKEN && !process.env.VERCEL && process.env.AI_FORCE !== "1") return false;
   return (await hit("ai:day", 24 * 60 * 60_000)) <= AI_DAILY_CAP();
 }
 
