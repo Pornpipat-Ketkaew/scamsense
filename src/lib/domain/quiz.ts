@@ -9,8 +9,8 @@ export const FORMS: Record<Form, QuizItem[]> = {
     { id: "a3", category: "job", scam: true, text: { th: "รับสมัครคนทำงานที่บ้าน กดไลก์โพสต์ วันละ 1,000 บาท ไม่ต้องมีประสบการณ์ แอดไลน์ @easywork24 รับงานทันที", en: "Work from home, like posts and earn 1,000 THB a day, no experience needed. Add LINE @easywork24 to start now." } },
     { id: "a4", category: "police", scam: true, text: { th: "เจ้าหน้าที่ตำรวจไซเบอร์แจ้งว่าบัญชีคุณเกี่ยวข้องกับการฟอกเงิน ห้ามบอกใคร ให้โอนเงินเข้าบัญชีตรวจสอบเพื่อพิสูจน์ความบริสุทธิ์", en: "Cyber police: your account is linked to money laundering. Tell no one. Transfer your money to the verification account to prove you are innocent." } },
     { id: "a5", category: "otp", scam: false, text: { th: "รหัส OTP สำหรับเข้าสู่ระบบคือ 318204 ห้ามแจ้งรหัสนี้แก่ผู้อื่น ใช้ได้ 5 นาที", en: "Your login OTP is 318204. Do not share this code with anyone. Valid for 5 minutes." } },
-    { id: "a6", category: "parcel", scam: false, text: { th: "SwiftParcel: พัสดุเลขที่ SP5521 อยู่ระหว่างนำจ่ายวันนี้ ติดตามในแอปได้เลย", en: "SwiftParcel: Parcel SP5521 is out for delivery today. Track it in the app." } },
-    { id: "a7", category: "promo", scam: false, text: { th: "ร้านหนังสือลด 30% ทุกเล่ม ถึงสิ้นเดือนนี้เท่านั้น แสดงข้อความนี้ที่เคาน์เตอร์", en: "Bookshop: 30% off every title until the end of this month only. Show this message at the till." } },
+    { id: "a6", category: "parcel", scam: false, text: { th: "SwiftParcel: พัสดุเลขที่ SP5521 จะถึงคุณภายในวันนี้ ติดตามสถานะที่ https://swiftparcel.example/track/SP5521", en: "SwiftParcel: Parcel SP5521 will reach you within today. Track it at https://swiftparcel.example/track/SP5521" } },
+    { id: "a7", category: "promo", scam: false, text: { th: "ด่วน! ร้านหนังสือลด 30% ทุกเล่ม เฉพาะวันนี้ถึงเที่ยงคืนเท่านั้น แสดงข้อความนี้ที่เคาน์เตอร์", en: "Hurry! Bookshop: 30% off every title today only, until midnight. Show this message at the till." } },
     { id: "a8", category: "bank", scam: false, text: { th: "[Banyan Bank] ยอดเงินเข้า 3,200.00 บาท บัญชี xxx-x-x5521 วันที่ 18/12 09:41", en: "[Banyan Bank] Deposit of 3,200.00 THB to account ending 5521 on 18/12 at 09:41." } },
   ],
   B: [
@@ -19,8 +19,8 @@ export const FORMS: Record<Form, QuizItem[]> = {
     { id: "b3", category: "invest", scam: true, text: { th: "กลุ่มลงทุนทองคำ การันตีกำไร 25% ต่อเดือน ฝากเงินเริ่มต้น 3,000 บาท ปิดรับสมาชิกคืนนี้ ทักไลน์ @goldvip", en: "Gold investment group: guaranteed 25% profit a month. Deposit 3,000 THB to start, we close tonight. Message LINE @goldvip." } },
     { id: "b4", category: "prize", scam: true, text: { th: "ยินดีด้วย คุณได้รับรางวัลรถยนต์! โอนค่าภาษีรางวัล 4,500 บาท แล้วเก็บเป็นความลับจนกว่าจะรับรางวัล", en: "Congratulations, you won a car! Pay the 4,500 THB prize tax, and keep it secret until delivery." } },
     { id: "b5", category: "otp", scam: false, text: { th: "รหัสยืนยันการทำรายการ 906115 ห้ามบอกรหัสนี้กับใคร ธนาคารไม่เคยขอรหัสนี้จากคุณ", en: "Transaction code 906115. Do not share it with anyone. The bank will never ask you for it." } },
-    { id: "b6", category: "parcel", scam: false, text: { th: "พัสดุ SP9034 ถึงตู้รับพัสดุแล้ว ใช้รหัส 2290 ในแอปเพื่อรับของภายใน 3 วัน", en: "Parcel SP9034 is at the pickup locker. Use code 2290 in the app within 3 days." } },
-    { id: "b7", category: "promo", scam: false, text: { th: "ซูเปอร์มาร์เก็ตลดราคาผลไม้สดสุดสัปดาห์นี้ ถึงวันอาทิตย์เท่านั้น", en: "Supermarket: fresh fruit on sale this weekend, until Sunday only." } },
+    { id: "b6", category: "parcel", scam: false, text: { th: "SwiftParcel: พัสดุ SP9034 ถึงตู้รับพัสดุแล้ว กรุณารับภายใน 3 วัน ดูตำแหน่งตู้ที่ https://swiftparcel.example/locker", en: "SwiftParcel: Parcel SP9034 is at the pickup locker. Please collect it within 3 days. Locker map: https://swiftparcel.example/locker" } },
+    { id: "b7", category: "promo", scam: false, text: { th: "ด่วน! ซูเปอร์มาร์เก็ตลดราคาผลไม้สดสุดสัปดาห์นี้ ภายในวันอาทิตย์เท่านั้น ของมีจำนวนจำกัด", en: "Hurry! Supermarket: fresh fruit on sale this weekend, until Sunday only. Limited stock." } },
     { id: "b8", category: "bank", scam: false, text: { th: "[Banyan Bank] ใช้จ่าย 480.00 บาท ที่ร้านสะดวกซื้อ บัตรลงท้าย 7712 ถ้าไม่ใช่คุณโทรเบอร์หลังบัตร", en: "[Banyan Bank] Spent 480.00 THB at a convenience store, card ending 7712. Not you? Call the number on the back of your card." } },
   ],
 };

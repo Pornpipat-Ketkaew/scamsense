@@ -96,6 +96,7 @@ export default function Chat({ id, locale, strings: s, scenarios }: Props) {
               </div>
             );
           })}
+          {busy && <div className="msg" aria-hidden="true"><div className="who">{s.scammer}</div><div className="bubble" data-testid="typing">…</div></div>}
           <div ref={end} />
         </div>
         {active && (

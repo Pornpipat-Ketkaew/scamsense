@@ -28,10 +28,14 @@ export function blend(text: string, rules: RulesResult, ai: AiResult | null): Bl
   const aiP = ai.verdict === "scam" ? 0.5 + 0.5 * ai.confidence : ai.verdict === "likely_safe" ? 0.5 - 0.5 * ai.confidence : 0.5;
   const score = Math.round(((rules.score / 0.55) * 0.5 * 0.4 + aiP * 0.6) * 100) / 100;
 
+  // Verdicts are ordered. Adjacent disagreement (e.g. scam vs suspicious) takes the more cautious one; a two-step
+  // disagreement (scam vs likely_safe) is shown honestly as "suspicious", unless the rules found hard evidence.
+  const ORDER: Verdict[] = ["likely_safe", "suspicious", "scam"];
+  const a = ORDER.indexOf(rules.verdict), b = ORDER.indexOf(ai.verdict);
   let verdict: Verdict;
-  if (rules.verdict === ai.verdict) verdict = rules.verdict;
-  else if (rules.score >= 0.8) verdict = "scam"; // hard evidence (e.g. OTP request plus a bad link)
-  else verdict = "suspicious"; // disagreement is shown honestly, never silently resolved
+  if (Math.abs(a - b) === 0) verdict = rules.verdict;
+  else if (Math.abs(a - b) === 1) verdict = ORDER[Math.max(a, b)];
+  else verdict = rules.score >= 0.8 ? "scam" : "suspicious";
   // A "scam" verdict must be backed by at least one quoted piece of evidence.
   if (verdict === "scam" && evidence.length === 0) verdict = "suspicious";
   return { verdict, score: Math.min(1, score), evidence, reasonTh: ai.reasonTh, reasonEn: ai.reasonEn, usedAi: true };

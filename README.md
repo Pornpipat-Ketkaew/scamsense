@@ -21,13 +21,13 @@ Measured on 112 hand-labelled Thai and English messages (70 scams, 42 genuine) i
 
 | Rules engine only | Recall | Precision | False alarms on genuine | F1 |
 |---|---|---|---|---|
-| All 112 messages | 94.3% | 98.5% | 2.4% | 0.964 |
-| 45 held-out "test" messages | 89.3% | 96.2% | 5.9% | 0.926 |
+| All 112 messages | 92.9% | 100% | 0% | 0.963 |
+| 45 "test" messages | 89.3% | 100% | 0% | 0.943 |
 
 How to read this honestly:
 
 - I wrote the test messages myself, so real-world accuracy will be lower. The 112-message set is a regression test and a starting point, not a benchmark.
-- Before any tuning the held-out F1 was 0.909 ([`eval/results-rules-baseline.json`](eval/results-rules-baseline.json)). I then tuned rules only on the "dev" misses. Some Thai and English messages are translations of each other and sit in different splits, so the test split is not fully independent.
+- Before any tuning the held-out F1 was 0.909 ([`eval/results-rules-baseline.json`](eval/results-rules-baseline.json)). I then tuned rules on the "dev" misses, and later lowered the weight of a fee-only mention after a genuine tuition notice was wrongly flagged during testing. So the test split is no longer untouched, and some Thai and English messages are translations of each other across splits. Treat the numbers as a regression gate, not a benchmark.
 - CI fails if the rules-only F1 drops below 0.90 or false alarms exceed 8%.
 - A manual workflow (`eval-ai.yml`) runs the AI layer and the blended checker on the same set and writes `eval/results-ai.json`.
 - Known misses are listed by running `npx tsx scripts/eval-rules.ts --misses`. They include a scam that only asks for a callback number and one that only asks for a tax payment.
