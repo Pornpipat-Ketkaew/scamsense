@@ -2,7 +2,7 @@
 
 Practise spotting scams somewhere safe, before you meet a real one. Thai first, English switch.
 
-**Live:** _[add URL after deploy]_
+**Live:** https://scamsense-rust.vercel.app
 
 Phone and message scams cost Thai people billions of baht a year, and most people only learn the warning signs after they have been hit. ScamSense lets you chat with a simulated scammer, shows which red flags you missed, checks suspicious messages you paste in, and measures whether people really get better.
 
