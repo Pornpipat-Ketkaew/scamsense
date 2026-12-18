@@ -1,4 +1,4 @@
-import { eq, inArray } from "drizzle-orm";
+import { eq, inArray, like } from "drizzle-orm";
 import { getDb, schema } from "@/lib/db";
 
 /** Removes everything stored for one anonymous user (right to erasure). */
@@ -9,6 +9,7 @@ export async function eraseUser(userId: string) {
   await db.delete(schema.practiceSessions).where(eq(schema.practiceSessions.userId, userId));
   await db.delete(schema.testAttempts).where(eq(schema.testAttempts.userId, userId));
   await db.delete(schema.checkEvents).where(eq(schema.checkEvents.userId, userId));
+  await db.delete(schema.usage).where(like(schema.usage.key, `%:${userId}`)); // rate-limit counters keyed by this user
   await db.delete(schema.users).where(eq(schema.users.id, userId));
   return { sessions: sessions.length };
 }
