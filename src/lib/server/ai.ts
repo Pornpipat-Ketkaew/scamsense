@@ -2,7 +2,7 @@ import { generateObject } from "ai";
 import { z } from "zod";
 import { FLAG_IDS } from "@/lib/domain/flags";
 
-export const MODEL = process.env.AI_MODEL ?? "anthropic/claude-haiku-5-5";
+export const MODEL = process.env.AI_MODEL ?? "anthropic/claude-haiku-5.5";
 
 /** Test hook: lets tests replace the model call. */
 let override: ((kind: string, args: unknown) => unknown) | null = null;
@@ -48,7 +48,8 @@ export async function scammerTurn(args: {
       abortSignal: AbortSignal.timeout(12_000),
     });
     return object;
-  } catch {
+  } catch (e) {
+    console.error("ai:scammerTurn failed", e instanceof Error ? e.name : "unknown");
     return null;
   }
 }
@@ -67,7 +68,8 @@ export async function classifyMessage(text: string): Promise<CheckResult | null>
       abortSignal: AbortSignal.timeout(12_000),
     });
     return object;
-  } catch {
+  } catch (e) {
+    console.error("ai:classify failed", e instanceof Error ? e.name : "unknown");
     return null;
   }
 }
