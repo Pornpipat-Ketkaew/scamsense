@@ -22,6 +22,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <a href="/practice">{tr("navPractice", l)}</a>
               <a href="/check">{tr("navCheck", l)}</a>
               <a href="/stats">{tr("navStats", l)}</a>
+              <a href="/about">{tr("navAbout", l)}</a>
             </nav>
             <LangSwitch label={tr("language", l)} next={l === "th" ? "en" : "th"} />
           </div>

@@ -44,3 +44,25 @@ describe("retention", () => {
     expect(s.score).toBe(77);
   });
 });
+
+describe("erasure", () => {
+  it("removes every row tied to a user and nothing else", async () => {
+    const { eraseUser } = await import("@/lib/server/erase");
+    const { runCheck } = await import("@/lib/server/check");
+    const { submitQuiz } = await import("@/lib/server/quiz");
+    const { FORMS } = await import("@/lib/domain/quiz");
+    const db = await getDb();
+    for (const id of ["er1", "er2"]) {
+      await db.insert(schema.users).values({ id, preForm: "A" });
+      await startSession(id, "bank", "en");
+      await runCheck(id, "please read me the OTP and verify at https://bit.ly/x now", true);
+      await submitQuiz({ id, preForm: "A" }, "pre", Object.fromEntries(FORMS.A.map((i) => [i.id, i.scam])));
+    }
+    await eraseUser("er1");
+    expect(await db.select().from(schema.users).where(eq(schema.users.id, "er1"))).toHaveLength(0);
+    expect(await db.select().from(schema.checkEvents).where(eq(schema.checkEvents.userId, "er1"))).toHaveLength(0);
+    expect(await db.select().from(schema.testAttempts).where(eq(schema.testAttempts.userId, "er1"))).toHaveLength(0);
+    expect(await db.select().from(schema.practiceSessions).where(eq(schema.practiceSessions.userId, "er1"))).toHaveLength(0);
+    expect(await db.select().from(schema.practiceSessions).where(eq(schema.practiceSessions.userId, "er2"))).toHaveLength(1);
+  });
+});
