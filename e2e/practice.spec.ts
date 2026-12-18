@@ -45,3 +45,17 @@ test("message checker flags a scam and clears a genuine OTP notice", async ({ pa
   await page.getByTestId("check-btn").click();
   await expect(page.getByTestId("verdict")).toHaveAttribute("data-verdict", "likely_safe");
 });
+
+test("pre-test, stats page", async ({ page }) => {
+  await page.goto("/");
+  await page.getByTestId("cta-start").click();
+  await expect(page).toHaveURL(/\/test\/pre/);
+  for (let k = 0; k < 8; k++) await page.getByTestId(`q-${k}-scam`).click();
+  await page.getByTestId("quiz-submit").click();
+  await expect(page.getByTestId("quiz-score")).toBeVisible();
+  const score = Number(await page.getByTestId("quiz-score").innerText());
+  expect(score).toBe(4); // calling everything a scam gets exactly the 4 real scams right
+  await page.goto("/stats");
+  await expect(page.getByTestId("stat-users")).toBeVisible();
+  await expect(page.getByText("95%")).toBeVisible();
+});

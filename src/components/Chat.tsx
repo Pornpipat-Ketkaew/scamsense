@@ -137,7 +137,7 @@ export default function Chat({ id, locale, strings: s, scenarios }: Props) {
             </>
           )}
           {v.realWorld && <div className="callout"><strong>{s.realWorld}</strong><br />{v.realWorld[locale]}</div>}
-          <p><a className="btn" href="/practice">{s.tryAnother}</a></p>
+          <p><a className="btn" href="/practice">{s.tryAnother}</a>{" "}<a className="btn ghost" href="/test/post">{s.quizPostTitle}</a></p>
         </section>
       )}
     </>

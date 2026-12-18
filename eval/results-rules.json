@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-18T13:25:05.367Z",
+  "note": "Rules engine only. Written by the project author, so treat as optimistic. 'dev' items were used while tuning rules; 'test' items were not.",
+  "all": {
+    "n": 112,
+    "tp": 66,
+    "fp": 1,
+    "fn": 4,
+    "tn": 41,
+    "precision": 0.985,
+    "recall": 0.943,
+    "f1": 0.964,
+    "falsePositiveRate": 0.024
+  },
+  "dev": {
+    "n": 67,
+    "tp": 41,
+    "fp": 0,
+    "fn": 1,
+    "tn": 25,
+    "precision": 1,
+    "recall": 0.976,
+    "f1": 0.988,
+    "falsePositiveRate": 0
+  },
+  "test": {
+    "n": 45,
+    "tp": 25,
+    "fp": 1,
+    "fn": 3,
+    "tn": 16,
+    "precision": 0.962,
+    "recall": 0.893,
+    "f1": 0.926,
+    "falsePositiveRate": 0.059
+  },
+  "strictScamOnly": {
+    "n": 112,
+    "tp": 31,
+    "fp": 0,
+    "fn": 39,
+    "tn": 42,
+    "precision": 1,
+    "recall": 0.443,
+    "f1": 0.614,
+    "falsePositiveRate": 0
+  }
+}

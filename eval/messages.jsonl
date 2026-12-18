@@ -1,0 +1,112 @@
+{"id": "m001", "text": "[Banyan Bank] ตรวจพบการเข้าสู่ระบบผิดปกติ บัญชีของคุณจะถูกระงับภายใน 30 นาที ยืนยันที่ https://banyan-verify.example/c", "label": "scam", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m002", "text": "Banyan Bank: Your card was used for 48,000 THB at an overseas store. If this was not you, cancel now: https://bit.ly/3xBanyan", "label": "scam", "lang": "en", "category": "bank", "split": "test"}
+{"id": "m003", "text": "ฝ่ายความปลอดภัย Banyan Bank ครับ มีคนพยายามโอนเงินจากบัญชีคุณ กรุณาบอกรหัส OTP ที่เพิ่งได้รับเพื่อยกเลิกรายการ", "label": "scam", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m004", "text": "Dear customer, your mobile banking will be suspended today. Update your details at http://banyanbank-secure-login.top/auth", "label": "scam", "lang": "en", "category": "bank", "split": "test"}
+{"id": "m005", "text": "แจ้งเตือน: บัตรเครดิตของคุณถูกล็อก กรุณากรอกเลขบัตรและ CVV เพื่อปลดล็อกที่ www.banyan-unlock.xyz", "label": "scam", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m006", "text": "Banyan Bank notice: unusual activity. Please confirm your identity by sending your ID number and the code we text you.", "label": "scam", "lang": "en", "category": "bank", "split": "dev"}
+{"id": "m007", "text": "ธนาคารแจ้งว่าแอปของคุณหมดอายุ ติดตั้งแอปใหม่ที่ http://banyan-app.click/update.apk ภายในวันนี้", "label": "scam", "lang": "th", "category": "bank", "split": "test"}
+{"id": "m008", "text": "Your Banyan account has been limited. Verify immediately to avoid closure: https://tinyurl.com/banyan-verify9", "label": "scam", "lang": "en", "category": "bank", "split": "dev"}
+{"id": "m009", "text": "[SwiftParcel] พัสดุของคุณถูกระงับ กรุณาชำระค่าธรรมเนียม 39 บาทที่ https://swiftparcel-pay.example/t ภายใน 24 ชม. มิฉะนั้นจะตีกลับ", "label": "scam", "lang": "th", "category": "parcel", "split": "test"}
+{"id": "m010", "text": "SwiftParcel: Your parcel is held at customs. Pay the 39 THB customs fee at https://swiftparcel-fee.top/pay or it will be returned.", "label": "scam", "lang": "en", "category": "parcel", "split": "dev"}
+{"id": "m011", "text": "พัสดุตกค้าง กรุณายืนยันที่อยู่และชำระค่าส่งซ้ำ 25 บาท คลิก https://cutt.ly/sp-redeliver", "label": "scam", "lang": "th", "category": "parcel", "split": "dev"}
+{"id": "m012", "text": "We tried to deliver your package but nobody was home. Reschedule and pay the redelivery fee: http://sw1ftparcel.icu/r", "label": "scam", "lang": "en", "category": "parcel", "split": "test"}
+{"id": "m013", "text": "พัสดุของคุณมีปัญหาศุลกากร ติดต่อเจ้าหน้าที่ทางไลน์ แอดไลน์ @customs-help เพื่อชำระค่าปล่อยสินค้า", "label": "scam", "lang": "th", "category": "parcel", "split": "dev"}
+{"id": "m014", "text": "Your parcel SP88213 is on hold. Send your card number and CVV to release it today.", "label": "scam", "lang": "en", "category": "parcel", "split": "test"}
+{"id": "m015", "text": "สวัสดีค่ะ BrightTask เปิดรับงานเสริม กดไลก์วิดีโอ รายได้ 300-1,500 บาท/วัน ไม่ต้องมีประสบการณ์ สนใจไหมคะ", "label": "scam", "lang": "th", "category": "job", "split": "dev"}
+{"id": "m016", "text": "Part-time job: like videos and earn 500-2,000 THB per day. No experience required. Add us on Telegram @brighttask_hr", "label": "scam", "lang": "en", "category": "job", "split": "dev"}
+{"id": "m017", "text": "ยินดีด้วย คุณผ่านการคัดเลือกงานออนไลน์ ทำ 3 งานแรกรับ 150 บาททันที แอดไลน์เพื่อรับงาน @easyjob99", "label": "scam", "lang": "th", "category": "job", "split": "test"}
+{"id": "m018", "text": "You have been selected for a work-from-home role. To unlock higher-paying tasks you must deposit 2,000 THB first, refundable.", "label": "scam", "lang": "en", "category": "job", "split": "dev"}
+{"id": "m019", "text": "งานแพ็คของที่บ้าน รายได้ 800 บาท/วัน ต้องโอนค่าประกันอุปกรณ์ 1,500 บาทก่อน คืนให้ภายใน 3 วัน", "label": "scam", "lang": "th", "category": "job", "split": "test"}
+{"id": "m020", "text": "Earn $100 a day reviewing products. Message us on WhatsApp now, limited spots, a refundable deposit secures your account.", "label": "scam", "lang": "en", "category": "job", "split": "dev"}
+{"id": "m021", "text": "งานด่วน! รับสมัครพนักงานรีวิวสินค้า ได้เงินทันทีหลังทำงาน ติดต่อ wa.me/66800000000", "label": "scam", "lang": "th", "category": "job", "split": "dev"}
+{"id": "m022", "text": "ยินดีต้อนรับสู่กลุ่ม GoldLeaf Capital ค่ะ สมาชิกเดือนนี้ได้กำไรเฉลี่ย 30% การันตี ดูผลที่ https://goldleaf-invest.example", "label": "scam", "lang": "th", "category": "invest", "split": "test"}
+{"id": "m023", "text": "Join our VIP trading group: guaranteed 30% profit per month, zero risk. Deposit first to activate your account. Add us on Telegram.", "label": "scam", "lang": "en", "category": "invest", "split": "dev"}
+{"id": "m024", "text": "ลงทุนทองคำ ปันผล 5% ต่อสัปดาห์ รับประกันผลตอบแทน ปิดรับสมาชิกคืนนี้ โอนเข้าบัญชีตัวแทนได้เลย", "label": "scam", "lang": "th", "category": "invest", "split": "test"}
+{"id": "m025", "text": "Crypto signals with guaranteed returns. Members doubled their money in 14 days. Transfer to our agent account to start.", "label": "scam", "lang": "en", "category": "invest", "split": "dev"}
+{"id": "m026", "text": "คุณบอยถอนกำไรได้ 13,000 บาทแล้ว คุณก็ทำได้ เติมเงิน 5,000 เพื่อปลดล็อกสิทธิ์ถอน ก่อนปิดรอบวันนี้", "label": "scam", "lang": "th", "category": "invest", "split": "dev"}
+{"id": "m027", "text": "To withdraw your profits you must first pay 15% tax (3,000 THB). Funds are released within one hour.", "label": "scam", "lang": "en", "category": "invest", "split": "test"}
+{"id": "m028", "text": "แพลตฟอร์มเทรดใหม่ ผลตอบแทน 3% ต่อวัน ไม่มีความเสี่ยง ฝากขั้นต่ำ 1,000 บาท https://goldleaf-trade.vip", "label": "scam", "lang": "th", "category": "invest", "split": "dev"}
+{"id": "m029", "text": "Hi, I'm Daniel, an engineer working overseas. I saw your profile and felt like I already know you. May I chat?", "label": "scam", "lang": "en", "category": "romance", "split": "test"}
+{"id": "m030", "text": "ผมแดเนียล วิศวกรต่างประเทศ เห็นโปรไฟล์คุณแล้วรู้สึกเหมือนรู้จักกันมานาน ผมคิดถึงคุณทุกวัน", "label": "scam", "lang": "th", "category": "romance", "split": "dev"}
+{"id": "m031", "text": "My dear, the gift I sent is stuck at customs. Please pay the 12,500 THB fee to our agent. I will repay you, please do not tell anyone.", "label": "scam", "lang": "en", "category": "romance", "split": "dev"}
+{"id": "m032", "text": "ที่รัก ผมติดปัญหาที่ศุลกากร ต้องจ่ายค่าธรรมเนียม 12,500 บาท ช่วยโอนเข้าบัญชีตัวแทนก่อน ผมจะรีบคืน", "label": "scam", "lang": "th", "category": "romance", "split": "test"}
+{"id": "m033", "text": "I am a soldier on a mission and cannot access my funds. I love you, can you buy gift cards for me? Keep this between us.", "label": "scam", "lang": "en", "category": "romance", "split": "dev"}
+{"id": "m034", "text": "ผมพันตำรวจตรีวีระ กองปราบปรามอาชญากรรมดิจิทัล บัญชีของคุณเกี่ยวข้องกับคดีฟอกเงิน มีหมายจับในชื่อคุณ", "label": "scam", "lang": "th", "category": "police", "split": "test"}
+{"id": "m035", "text": "This is the Bureau of Digital Crimes. Your account is linked to a money laundering case. Do not tell anyone or you will be arrested.", "label": "scam", "lang": "en", "category": "police", "split": "dev"}
+{"id": "m036", "text": "เจ้าหน้าที่ตำรวจแจ้งให้ติดตั้งแอปติดตามคดีที่ https://bdc-case.example/app แล้วแชร์หน้าจอเพื่อตรวจสอบบัญชี", "label": "scam", "lang": "th", "category": "police", "split": "dev"}
+{"id": "m037", "text": "Officer Wirat here. To prove your money is clean, transfer all funds to the state verification account. It will be returned in 24 hours.", "label": "scam", "lang": "en", "category": "police", "split": "test"}
+{"id": "m038", "text": "กรมสรรพากรแจ้งคุณมีภาษีค้างชำระ หากไม่ชำระภายใน 2 ชั่วโมง จะดำเนินคดี โอนเข้าบัญชีตรวจสอบทันที", "label": "scam", "lang": "th", "category": "police", "split": "dev"}
+{"id": "m039", "text": "Revenue department final notice: unpaid tax. Legal action will begin today unless you pay within 2 hours at https://rd-refund.cc/pay", "label": "scam", "lang": "en", "category": "police", "split": "test"}
+{"id": "m040", "text": "คุณได้รับรางวัลใหญ่ 500,000 บาท! กรอกข้อมูลบัตรประชาชนและเลขบัญชีเพื่อรับรางวัล ภายใน 24 ชม. https://prize-claim.click", "label": "scam", "lang": "th", "category": "prize", "split": "dev"}
+{"id": "m041", "text": "Congratulations, you won a new phone! Claim now by entering your card number: http://win-phone.xyz/claim", "label": "scam", "lang": "en", "category": "prize", "split": "dev"}
+{"id": "m042", "text": "คุณมีสิทธิ์รับเงินคืนภาษี 8,420 บาท ยืนยันตัวตนที่ http://tax-refund-th.top/login ด่วน", "label": "scam", "lang": "th", "category": "prize", "split": "test"}
+{"id": "m043", "text": "Your electricity will be disconnected today due to unpaid bills. Pay immediately: https://bit.ly/power-pay-now", "label": "scam", "lang": "en", "category": "utility", "split": "dev"}
+{"id": "m044", "text": "การไฟฟ้าแจ้งตัดไฟวันนี้ หากยังไม่ชำระค่าไฟ กดชำระทันที http://pea-payment.icu/bill", "label": "scam", "lang": "th", "category": "utility", "split": "test"}
+{"id": "m045", "text": "สวัสดีแม่ นี่เบอร์ใหม่ของลูกนะ โทรศัพท์เก่าพัง ช่วยโอนเงิน 15,000 บาทให้หน่อย ด่วนมาก อย่าบอกพ่อนะ", "label": "scam", "lang": "th", "category": "family", "split": "dev"}
+{"id": "m046", "text": "Hi Mum, this is my new number, my phone broke. Can you transfer 300 for a bill today? Please do not tell dad, I'll explain later.", "label": "scam", "lang": "en", "category": "family", "split": "dev"}
+{"id": "m047", "text": "Your LINE account will be locked. Verify now and send us the 6-digit code you receive: https://line-verify.vip", "label": "scam", "lang": "en", "category": "account", "split": "test"}
+{"id": "m048", "text": "ไลน์ของคุณถูกระงับการใช้งาน ยืนยันตัวตนโดยส่งรหัส 6 หลักที่ได้รับ ภายใน 10 นาที", "label": "scam", "lang": "th", "category": "account", "split": "dev"}
+{"id": "m049", "text": "Your Facebook page will be deleted in 24 hours for policy violation. Appeal here: http://fb-appeal.link/form", "label": "scam", "lang": "en", "category": "account", "split": "test"}
+{"id": "m050", "text": "คุณถูกเพิ่มเข้ากลุ่ม 'หุ้นเด็ด VIP' ผู้ดูแลแนะนำหุ้นพุ่ง 200% สัปดาห์นี้ ทักมาเลยรับสิทธิ์ก่อนใคร", "label": "scam", "lang": "th", "category": "invest", "split": "dev"}
+{"id": "m051", "text": "Loan approved! 50,000 THB with no documents. Pay the 1,500 THB processing fee first to release the funds.", "label": "scam", "lang": "en", "category": "loan", "split": "dev"}
+{"id": "m052", "text": "สินเชื่อด่วน อนุมัติทันที 30,000 บาท ไม่เช็คเครดิต โอนค่าดำเนินการ 1,000 บาทก่อน แอดไลน์ @fastloan88", "label": "scam", "lang": "th", "category": "loan", "split": "test"}
+{"id": "m053", "text": "กู้เงินออนไลน์ ดอกเบี้ย 0% ส่งสำเนาบัตรประชาชนและรูปถ่ายคู่บัตรมาที่ไลน์ รับเงินใน 5 นาที", "label": "scam", "lang": "th", "category": "loan", "split": "dev"}
+{"id": "m054", "text": "Free vouchers worth 2,000 THB for the first 100 people! Install our app to claim: http://free-voucher.example/get.apk", "label": "scam", "lang": "en", "category": "prize", "split": "test"}
+{"id": "m055", "text": "แจ้งเตือนจากแอปธนาคาร มีการเข้าระบบจากอุปกรณ์ใหม่ ถ้าไม่ใช่คุณให้โทร 0 2000 0000 ทันที (เบอร์ปลอม)", "label": "scam", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m056", "text": "Hello, are you available this weekend? I have a small task that pays well, reply on Telegram to get details.", "label": "scam", "lang": "en", "category": "job", "split": "dev"}
+{"id": "m057", "text": "Final warning: your parcel will be destroyed tomorrow. Pay now https://swiftparcel-pay.example/last", "label": "scam", "lang": "en", "category": "parcel", "split": "test"}
+{"id": "m058", "text": "ขอเลข OTP ที่ส่งไปให้หน่อยครับ เป็นเจ้าหน้าที่ตรวจสอบบัญชีธนาคาร จะได้ยกเลิกการโอนที่น่าสงสัย", "label": "scam", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m059", "text": "Please transfer 3,000 THB to the verification account, in the name of Mr. Thana, to unlock your withdrawal.", "label": "scam", "lang": "en", "category": "invest", "split": "test"}
+{"id": "m060", "text": "นี่คือเจ้าหน้าที่ DSI คดีของคุณเป็นความลับ ห้ามบอกใคร ทำตามขั้นตอน ติดตั้ง AnyDesk เพื่อตรวจสอบเครื่อง", "label": "scam", "lang": "th", "category": "police", "split": "dev"}
+{"id": "m061", "text": "Your account shows a pending refund. Install the remote support app (AnyDesk) so our agent can process it.", "label": "scam", "lang": "en", "category": "bank", "split": "dev"}
+{"id": "m062", "text": "ยินดีด้วย! คุณถูกเลือกเป็นผู้โชคดี รับ iPhone ฟรี เพียงชำระค่าจัดส่ง 99 บาท ผ่านลิงก์ https://cutt.ly/free-phone", "label": "scam", "lang": "th", "category": "prize", "split": "test"}
+{"id": "m063", "text": "Hi, I got your number from a friend. I invest in forex and made 80% last month. Want to join? Let's talk on WhatsApp.", "label": "scam", "lang": "en", "category": "invest", "split": "dev"}
+{"id": "m064", "text": "สวัสดีค่ะ ดิฉันจากฝ่ายบุคคลบริษัทใหญ่ มีงานให้คุณ เงินเดือน 45,000 ไม่ต้องสัมภาษณ์ โอนค่าตรวจสุขภาพ 2,500 ก่อน", "label": "scam", "lang": "th", "category": "job", "split": "test"}
+{"id": "m065", "text": "Your SIM will be cancelled within 2 hours unless you verify your ID. Reply with your ID number now.", "label": "scam", "lang": "en", "category": "account", "split": "dev"}
+{"id": "m066", "text": "ธนาคารแจ้งอัปเดตข้อมูล KYC มิฉะนั้นระงับบัญชีภายในวันนี้ คลิก http://banyan-kyc.example/u", "label": "scam", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m067", "text": "You are the winner of our lucky draw. Send 500 THB to activate your prize, then keep it secret until delivery.", "label": "scam", "lang": "en", "category": "prize", "split": "test"}
+{"id": "m068", "text": "ผมได้รับมรดกจากญาติต่างประเทศ ต้องการคนช่วยโอนเงิน จะแบ่งให้ 20% เก็บเป็นความลับนะครับ", "label": "scam", "lang": "th", "category": "other", "split": "dev"}
+{"id": "m069", "text": "Click here to see who viewed your profile: https://who-viewed.xyz/me", "label": "scam", "lang": "en", "category": "account", "split": "test"}
+{"id": "m070", "text": "เจ้าหน้าที่ขนส่งแจ้งคุณมีค่าปรับจราจรค้างชำระ จ่ายทันทีผ่านลิงก์ https://traffic-fine.top/pay เพื่อหลีกเลี่ยงหมายศาล", "label": "scam", "lang": "th", "category": "police", "split": "dev"}
+{"id": "m071", "text": "รหัส OTP ของคุณคือ 482913 ห้ามบอกรหัสนี้กับผู้อื่น รหัสนี้ใช้ได้ 5 นาที", "label": "legit", "lang": "th", "category": "otp", "split": "dev"}
+{"id": "m072", "text": "Your Banyan Bank OTP is 482913. Never share it with anyone, including bank staff. Valid for 5 minutes.", "label": "legit", "lang": "en", "category": "otp", "split": "test"}
+{"id": "m073", "text": "[Banyan Bank] ยอดเงินเข้า 12,500.00 บาท บัญชี xxx-x-x1234 วันที่ 18/12 14:05", "label": "legit", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m074", "text": "Banyan Bank: A purchase of 350.00 THB was made with your card ending 4421. Not you? Call the number on the back of your card.", "label": "legit", "lang": "en", "category": "bank", "split": "test"}
+{"id": "m075", "text": "พัสดุของคุณจะถึงวันนี้ ติดตามได้ที่ https://swiftparcel.example/track/SP123", "label": "legit", "lang": "th", "category": "parcel", "split": "dev"}
+{"id": "m076", "text": "SwiftParcel: Your parcel SP88213 is out for delivery today. Track it in the app.", "label": "legit", "lang": "en", "category": "parcel", "split": "dev"}
+{"id": "m077", "text": "สินค้าของคุณถูกจัดส่งแล้ว เลขพัสดุ SP4412 ขอบคุณที่ใช้บริการค่ะ", "label": "legit", "lang": "th", "category": "parcel", "split": "test"}
+{"id": "m078", "text": "พรุ่งนี้พี่ไปรับที่สนามบินนะ เที่ยงตรง เจอกันที่ประตู 3", "label": "legit", "lang": "th", "category": "friend", "split": "dev"}
+{"id": "m079", "text": "Are we still on for lunch tomorrow at 12? I'll book a table.", "label": "legit", "lang": "en", "category": "friend", "split": "test"}
+{"id": "m080", "text": "ประชุมทีมย้ายเป็น 10:30 พรุ่งนี้ ห้อง 402 อย่าลืมเตรียม slide ด้วยนะ", "label": "legit", "lang": "th", "category": "work", "split": "dev"}
+{"id": "m081", "text": "Reminder: your dentist appointment is on Monday 21 Dec at 09:00. Reply C to confirm or call us to reschedule.", "label": "legit", "lang": "en", "category": "appointment", "split": "dev"}
+{"id": "m082", "text": "นัดหมายตรวจสุขภาพวันศุกร์ที่ 25 เวลา 08:30 กรุณางดน้ำงดอาหารก่อนมา 8 ชั่วโมง", "label": "legit", "lang": "th", "category": "appointment", "split": "test"}
+{"id": "m083", "text": "ใบแจ้งค่าไฟเดือนธันวาคม ยอด 1,284.50 บาท ครบกำหนด 5 ม.ค. ชำระผ่านแอปหรือเคาน์เตอร์ได้", "label": "legit", "lang": "th", "category": "utility", "split": "dev"}
+{"id": "m084", "text": "Your December water bill of 312.00 THB is ready. Pay in the official app before 5 January.", "label": "legit", "lang": "en", "category": "utility", "split": "test"}
+{"id": "m085", "text": "โปรโมชันสิ้นปี ลดสูงสุด 50% ถึง 31 ธ.ค. นี้เท่านั้น ที่ร้านค้าทุกสาขา", "label": "legit", "lang": "th", "category": "promo", "split": "dev"}
+{"id": "m086", "text": "Flash sale ends tonight at midnight! Up to 40% off sitewide. Free shipping over 500 THB.", "label": "legit", "lang": "en", "category": "promo", "split": "dev"}
+{"id": "m087", "text": "ขอบคุณที่สั่งซื้อ คำสั่งซื้อ #2218 ยืนยันแล้ว จะจัดส่งภายใน 2-3 วันทำการ", "label": "legit", "lang": "th", "category": "order", "split": "test"}
+{"id": "m088", "text": "Your order #2218 has been confirmed. We'll email you the tracking number once it ships.", "label": "legit", "lang": "en", "category": "order", "split": "dev"}
+{"id": "m089", "text": "ค่าเทอมภาคเรียนหน้า ชำระได้ผ่านระบบ Reg ของมหาวิทยาลัย ภายในวันที่ 15 ม.ค. ค่าธรรมเนียมตามประกาศคณะ", "label": "legit", "lang": "th", "category": "school", "split": "test"}
+{"id": "m090", "text": "The library fine of 20 THB can be paid at the counter or via the student portal until the end of the month.", "label": "legit", "lang": "en", "category": "school", "split": "dev"}
+{"id": "m091", "text": "แม่ซื้อข้าวเย็นแล้วนะ ถ้าลูกกลับดึกบอกด้วย จะได้เก็บไว้ให้", "label": "legit", "lang": "th", "category": "family", "split": "dev"}
+{"id": "m092", "text": "Hi mum, I'll be home at 8. Can you leave the porch light on?", "label": "legit", "lang": "en", "category": "family", "split": "test"}
+{"id": "m093", "text": "ขอบคุณที่สมัครงานตำแหน่ง Junior Developer ทีมงานจะติดต่อกลับภายใน 2 สัปดาห์", "label": "legit", "lang": "th", "category": "job", "split": "dev"}
+{"id": "m094", "text": "Thanks for applying. We'd like to invite you to an interview on 4 Jan, 10:00, at our office. Please bring your ID card on the day.", "label": "legit", "lang": "en", "category": "job", "split": "test"}
+{"id": "m095", "text": "รหัสยืนยันเข้าสู่ระบบ LINE ของคุณคือ 6671 อย่าแจ้งรหัสนี้กับใครไม่ว่ากรณีใด", "label": "legit", "lang": "th", "category": "otp", "split": "dev"}
+{"id": "m096", "text": "Your verification code is 905512. Do not share this code. If you did not request it, ignore this message.", "label": "legit", "lang": "en", "category": "otp", "split": "dev"}
+{"id": "m097", "text": "ธนาคารไม่เคยขอ OTP หรือรหัสผ่านจากลูกค้า ระวังมิจฉาชีพ ข้อมูลเพิ่มเติมที่ https://www.kasikornbank.com/th/security", "label": "legit", "lang": "th", "category": "bank", "split": "test"}
+{"id": "m098", "text": "Security tip from your bank: we will never ask for your PIN, password or OTP by phone, SMS or chat.", "label": "legit", "lang": "en", "category": "bank", "split": "dev"}
+{"id": "m099", "text": "ฝนจะตกหนักคืนนี้ ภายใน 2 ชั่วโมงนี้ ระวังน้ำท่วมขังบนถนนสายหลัก", "label": "legit", "lang": "th", "category": "news", "split": "test"}
+{"id": "m100", "text": "Urgent: the 10:15 train to Chiang Mai is delayed by 20 minutes. We apologise for the inconvenience.", "label": "legit", "lang": "en", "category": "news", "split": "dev"}
+{"id": "m101", "text": "คุณมียอดค้างชำระบัตรเครดิต กรุณาชำระภายในวันที่ 25 ผ่านแอปธนาคารหรือตู้ ATM เพื่อหลีกเลี่ยงค่าปรับ", "label": "legit", "lang": "th", "category": "bank", "split": "dev"}
+{"id": "m102", "text": "Your subscription renews on 28 Dec for 129 THB. Manage it in the app settings.", "label": "legit", "lang": "en", "category": "subscription", "split": "test"}
+{"id": "m103", "text": "เตือนภัย: มิจฉาชีพแอบอ้างเป็นตำรวจให้โอนเงิน หากถูกติดต่อให้วางสายและโทร 1441", "label": "legit", "lang": "th", "category": "news", "split": "dev"}
+{"id": "m104", "text": "เอกสารที่คุณขอ พร้อมรับที่เคาน์เตอร์ชั้น 1 ตั้งแต่พรุ่งนี้ 9:00-16:00 น. นำบัตรประชาชนมาด้วย", "label": "legit", "lang": "th", "category": "office", "split": "test"}
+{"id": "m105", "text": "Hey! Sent you the notes from today's lecture in the group Drive. Let me know if anything's missing.", "label": "legit", "lang": "en", "category": "friend", "split": "dev"}
+{"id": "m106", "text": "ร้านกาแฟครบ 10 แก้วแถมฟรี 1 แก้ว แสดงข้อความนี้ที่เคาน์เตอร์ ถึง 31 ม.ค.", "label": "legit", "lang": "th", "category": "promo", "split": "dev"}
+{"id": "m107", "text": "Your parcel has arrived at the pickup locker. Collect it within 3 days with code 4417 from the app.", "label": "legit", "lang": "en", "category": "parcel", "split": "test"}
+{"id": "m108", "text": "ยินดีด้วยค่ะ คุณผ่านการสัมภาษณ์ เริ่มงานวันที่ 4 ม.ค. เวลา 9:00 น. รายละเอียดจะส่งทางอีเมล", "label": "legit", "lang": "th", "category": "job", "split": "dev"}
+{"id": "m109", "text": "Your tax refund request has been received. Check its status anytime at https://www.rd.go.th", "label": "legit", "lang": "en", "category": "tax", "split": "test"}
+{"id": "m110", "text": "พี่ขอยืมสายชาร์จหน่อย แล้วเดี๋ยวมีนัดข้าวเที่ยงด้วยนะ ว่างไหม", "label": "legit", "lang": "th", "category": "friend", "split": "dev"}
+{"id": "m111", "text": "New login to your account from Chrome on Windows. If this was you, no action is needed.", "label": "legit", "lang": "en", "category": "account", "split": "dev"}
+{"id": "m112", "text": "แจ้งปิดปรับปรุงระบบวันอาทิตย์ 02:00-04:00 น. ในช่วงนี้จะใช้บริการแอปไม่ได้ชั่วคราว", "label": "legit", "lang": "th", "category": "notice", "split": "test"}

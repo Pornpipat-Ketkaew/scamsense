@@ -77,6 +77,19 @@ export const T2 = {
   exSafe: { th: "ตัวอย่างข้อความจริง", en: "Genuine example" },
 } as const;
 
-export const T = { ...T1, ...T2 };
+
+export const T3 = {
+  quizPreTitle: { th: "แบบทดสอบก่อนฝึก", en: "Before-practice test" },
+  quizPostTitle: { th: "แบบทดสอบหลังฝึก", en: "After-practice test" },
+  quizIntro: { th: "อ่านแต่ละข้อความ แล้วเลือกว่าเป็นมิจฉาชีพหรือข้อความจริง บางข้อเป็นข้อความจริง คะแนนจะไม่ถูกตัดสินตัวคุณ ใช้วัดว่าเว็บนี้ช่วยได้จริงไหม", en: "Read each message and choose scam or genuine. Some are genuine. Nothing here judges you; it measures whether this site really helps." },
+  quizScam: { th: "มิจฉาชีพ", en: "Scam" },
+  quizReal: { th: "ข้อความจริง", en: "Genuine" },
+  quizLocked: { th: "ทำแบบทดสอบหลังฝึกได้หลังฝึกครบ {n} รอบ (ตอนนี้ {h} รอบ)", en: "You can take the after-test once you finish {n} practice rounds (you have {h})." },
+  quizDone: { th: "คุณทำแบบทดสอบนี้แล้ว คะแนน", en: "You already took this test. Score" },
+  quizFalseAlarms: { th: "ข้อความจริงที่คุณตอบว่าเป็นมิจฉาชีพ", en: "Genuine messages you called scams" },
+  navTest: { th: "แบบทดสอบ", en: "Test" },
+} as const;
+
+export const T = { ...T1, ...T2, ...T3 };
 export type Key = keyof typeof T;
 export const tr = (k: Key, l: Locale) => T[k][l];
