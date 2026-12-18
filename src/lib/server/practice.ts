@@ -124,7 +124,7 @@ export async function takeTurn(userId: string, sessionId: string, input: Input) 
   }
   await db.update(schema.practiceSessions).set({ userTurns, usedAi: s.usedAi + (usedAi ? 1 : 0) }).where(eq(schema.practiceSessions.id, sessionId));
   if (outcome) await finish(sessionId, outcome);
-  return { ok: true as const, ended: !!outcome, masked: note };
+  return { ok: true as const, ended: !!outcome, masked: note, usedAi };
 }
 
 export async function markFlag(userId: string, sessionId: string, messageIdx: number, flag: string) {

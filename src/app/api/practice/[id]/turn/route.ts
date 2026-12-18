@@ -2,6 +2,7 @@ import { getOrCreateUser } from "@/lib/server/identity";
 import { allow, clientIp, hashIp, LIMITS } from "@/lib/server/limits";
 import { takeTurn, viewSession, type Input } from "@/lib/server/practice";
 import { bad, json, readJson } from "@/lib/server/http";
+import { lastAiError } from "@/lib/server/ai";
 
 const ACTIONS = ["tap_link", "hang_up", "call_official", "ask_someone"];
 
@@ -17,5 +18,6 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
   else return bad("bad_request");
   const r = await takeTurn(user.id, id, input);
   if ("error" in r) return bad(r.error!, r.error === "not_found" ? 404 : 409);
-  return json({ ...(await viewSession(user.id, id)), masked: "masked" in r ? r.masked : [] });
+  const usedAi = "usedAi" in r ? r.usedAi : false;
+  return json({ ...(await viewSession(user.id, id)), masked: "masked" in r ? r.masked : [], aiError: usedAi ? null : lastAiError });
 }
