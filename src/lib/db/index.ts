@@ -13,6 +13,8 @@ export function getDb(): Promise<DB> {
   cached ??= (async () => {
     const url = process.env.DATABASE_URL;
     if (url) return neonDrizzle(url, { schema }) as unknown as DB;
+    // An in-memory database on a serverless host would silently lose data between requests.
+    if (process.env.VERCEL) throw new Error("DATABASE_URL is required in production");
     const { PGlite } = await import(/* webpackIgnore: true */ /* turbopackIgnore: true */ "@electric-sql/pglite");
     const client = new PGlite();
     const db = pgliteDrizzle(client, { schema }) as unknown as DB;
