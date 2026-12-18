@@ -5,6 +5,8 @@ import { FLAG_IDS } from "@/lib/domain/flags";
 export const MODEL = process.env.AI_MODEL ?? "anthropic/claude-haiku-5.5";
 
 /** Test hook: lets tests replace the model call. */
+/** Name of the most recent AI failure (class name only, never content). Shown in API responses to make outages diagnosable. */
+export let lastAiError: string | null = null;
 let override: ((kind: string, args: unknown) => unknown) | null = null;
 export const setAiOverride = (f: typeof override) => { override = f; };
 
@@ -49,7 +51,8 @@ export async function scammerTurn(args: {
     });
     return object;
   } catch (e) {
-    console.error("ai:scammerTurn failed", e instanceof Error ? e.name : "unknown");
+    lastAiError = e instanceof Error ? `${e.name}: ${e.message.slice(0, 120)}` : "unknown";
+    console.error("ai:scammerTurn failed", lastAiError);
     return null;
   }
 }
@@ -69,7 +72,8 @@ export async function classifyMessage(text: string): Promise<CheckResult | null>
     });
     return object;
   } catch (e) {
-    console.error("ai:classify failed", e instanceof Error ? e.name : "unknown");
+    lastAiError = e instanceof Error ? `${e.name}: ${e.message.slice(0, 120)}` : "unknown";
+    console.error("ai:classify failed", lastAiError);
     return null;
   }
 }
