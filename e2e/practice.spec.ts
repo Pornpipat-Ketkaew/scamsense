@@ -33,3 +33,15 @@ test("tapping the link ends the simulation as scammed and language switch works"
   await page.getByTestId("act-tap_link").click();
   await expect(page.getByTestId("debrief")).toContainText("fell for it");
 });
+
+test("message checker flags a scam and clears a genuine OTP notice", async ({ page }) => {
+  await page.goto("/check");
+  await page.getByRole("button", { name: "ตัวอย่างหลอกลวง" }).click();
+  await page.getByTestId("check-btn").click();
+  await expect(page.getByTestId("verdict")).toHaveAttribute("data-verdict", "scam");
+  await expect(page.locator("mark").first()).toBeVisible();
+
+  await page.getByRole("button", { name: "ตัวอย่างข้อความจริง" }).click();
+  await page.getByTestId("check-btn").click();
+  await expect(page.getByTestId("verdict")).toHaveAttribute("data-verdict", "likely_safe");
+});

@@ -6,7 +6,7 @@ export async function getLocale(): Promise<Locale> {
   return v === "en" ? "en" : "th";
 }
 
-export const T = {
+const T1 = {
   appName: { th: "ScamSense", en: "ScamSense" },
   tagline: { th: "ฝึกจับมิจฉาชีพในที่ปลอดภัย ก่อนเจอตัวจริง", en: "Practise spotting scammers somewhere safe, before you meet a real one" },
   intro: { th: "คุยกับมิจฉาชีพจำลองที่เล่นโดย AI ใน 6 สถานการณ์ที่เกิดขึ้นจริงในไทย แล้วดูว่าคุณพลาดสัญญาณเตือนตรงไหน ทุกชื่อธนาคาร บริษัท และลิงก์ในเว็บนี้เป็นของสมมติ", en: "Chat with a simulated scammer, played by AI, in six situations that really happen. Then see which warning signs you missed. Every bank, company and link here is fictional." },
@@ -50,5 +50,33 @@ export const T = {
   footer: { th: "โครงการเพื่อการเรียนรู้ ไม่เก็บข้อมูลส่วนตัว ถ้าถูกหลอกจริง โทร 1441 (ศูนย์ AOC) หรือแจ้งความ", en: "A learning project. No personal data collected. If you are scammed for real in Thailand, call 1441 (AOC) or report to the police." },
 } as const;
 
+
+export const T2 = {
+  checkTitle: { th: "ตรวจข้อความน่าสงสัย", en: "Check a suspicious message" },
+  checkIntro: { th: "วางข้อความจาก SMS, LINE หรืออีเมลที่ได้รับ แล้วดูว่ามีสัญญาณมิจฉาชีพอะไรบ้าง ระบบซ่อนเลขบัตร เบอร์โทร และรหัสให้อัตโนมัติ", en: "Paste a message from SMS, LINE or email and see which scam signals it contains. Card numbers, phone numbers and codes are masked automatically." },
+  checkPlaceholder: { th: "วางข้อความที่นี่…", en: "Paste the message here…" },
+  checkButton: { th: "ตรวจข้อความ", en: "Check message" },
+  consent: { th: "ช่วยพัฒนา ScamSense: เก็บข้อความนี้ (หลังซ่อนข้อมูลส่วนตัว) ไว้ใช้ปรับปรุงระบบ", en: "Help improve ScamSense: keep this message (after masking personal data) to improve the checker" },
+  noStore: { th: "ถ้าไม่ติ๊ก เราจะไม่เก็บข้อความของคุณ เก็บเพียงระดับความเสี่ยงและประเภทสัญญาณ", en: "If unticked, your text is not stored. Only the risk level and flag types are kept." },
+  verdict_scam: { th: "เสี่ยงสูง น่าจะเป็นมิจฉาชีพ", en: "High risk: likely a scam" },
+  verdict_suspicious: { th: "น่าสงสัย ระวังไว้ก่อน", en: "Suspicious: be careful" },
+  verdict_likely_safe: { th: "ไม่พบสัญญาณชัดเจน", en: "No clear warning signs" },
+  evidence: { th: "สัญญาณที่พบ", en: "Warning signs found" },
+  noEvidence: { th: "ไม่พบสัญญาณที่ชัดเจนในข้อความนี้ แต่ไม่ได้แปลว่าปลอดภัยเสมอไป", en: "No clear signs in this text. That does not guarantee it is safe." },
+  usedAiYes: { th: "วิเคราะห์ด้วยกฎ + AI", en: "Analysed with rules + AI" },
+  usedAiNo: { th: "วิเคราะห์ด้วยกฎเท่านั้น (AI ไม่พร้อมใช้งาน)", en: "Analysed with rules only (AI unavailable)" },
+  whatToDo: { th: "ควรทำอะไร", en: "What to do" },
+  whatToDoText: { th: "อย่ากดลิงก์หรือให้ข้อมูลใดๆ ติดต่อองค์กรนั้นผ่านเบอร์หรือแอปทางการที่คุณหาเอง ถ้าไม่แน่ใจ ถามคนใกล้ตัว หรือโทร 1441", en: "Do not tap links or share anything. Contact the organisation through an official number or app you look up yourself. If unsure, ask someone you trust, or call 1441 in Thailand." },
+  wasRight: { th: "ผลนี้ถูกต้องไหม", en: "Was this right?" },
+  right: { th: "ถูก", en: "Right" },
+  wrong: { th: "ผิด", en: "Wrong" },
+  thanks: { th: "ขอบคุณสำหรับความเห็น", en: "Thanks for the feedback" },
+  tooShort: { th: "ข้อความสั้นเกินไป", en: "That message is too short" },
+  examples: { th: "ลองตัวอย่าง", en: "Try an example" },
+  exScam: { th: "ตัวอย่างหลอกลวง", en: "Scam example" },
+  exSafe: { th: "ตัวอย่างข้อความจริง", en: "Genuine example" },
+} as const;
+
+export const T = { ...T1, ...T2 };
 export type Key = keyof typeof T;
 export const tr = (k: Key, l: Locale) => T[k][l];
