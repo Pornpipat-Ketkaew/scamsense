@@ -8,6 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "tsc --noEmit",
+    "eval:ai": "tsx scripts/eval-ai.ts",
+    "e2e": "playwright test --trace off",
     "test": "vitest run",
     "eval:rules": "tsx scripts/eval-rules.ts",
     "db:push": "drizzle-kit push"
