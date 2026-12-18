@@ -141,7 +141,12 @@ export async function markFlag(userId: string, sessionId: string, messageIdx: nu
 }
 
 /** View for the client. While the session is active, red-flag answers are never sent. */
-export async function viewSession(userId: string, sessionId: string) {
+export type SessionView = {
+  id: string; scenario: string; locale: string; status: string; score: number | null; userTurns: number; maxTurns: number;
+  messages: { idx: number; role: string; content: string; marks: string[]; flags?: string[] }[];
+  breakdown?: ReturnType<typeof computeScore>; realWorld?: { th: string; en: string };
+};
+export async function viewSession(userId: string, sessionId: string): Promise<SessionView | null> {
   const s = await ownSession(userId, sessionId);
   if (!s) return null;
   const msgs = await loadMessages(sessionId);
